@@ -18,6 +18,7 @@ List of SaaS boilerplates (starter kits) by stack
 ## Laravel (PHP)
 
 - Streamline https://streamlinelaravel.com
+- Keel - Laravel + AI starter kit: auth, teams, Paddle or Stripe behind one contract, streamed AI chat with a credit ledger. https://keelapp.gumroad.com/l/ubenfa
 - Laravel Spark https://spark.laravel.com
 - Larafast https://larafast.com
 - Electrik - Saas Starter Kit https://github.com/electrikhq/electrik
