@@ -85,6 +85,7 @@ List of SaaS boilerplates (starter kits) by stack
 ## Next.js
 
 - Next.js Boilerplate SaaS - https://nextjs-boilerplate.com/pro-saas-starter-kit
+- LaunchSaaS - Next.js, Supabase and Stripe packages, each with an agent skill for Claude Code and Codex https://launchsaas.dev
 
 ## React Native
 
